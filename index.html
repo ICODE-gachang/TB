@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>차가운 겨울 따뜻한 마음을 잇다 : 사회적 고립 계층 결핵 퇴치 운동</title>
+  <!-- Tailwind CSS 로드 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Pretendard / Noto Sans KR 웹폰트 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF7F2',
+            warmSand: '#F2ECE1',
+            forest: '#1B4332',
+            forestDark: '#122E22',
+            sealRed: '#C84B31',
+            sealRedDark: '#A63A23',
+            slateInk: '#1F2937',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1F2937;
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+    /* 크리스마스 씰 톱니 테두리 느낌 장식 */
+    .seal-stamp {
+      background: radial-gradient(circle at 0 50%, transparent 4px, #FFFFFF 4.5px) 0 0 / 100% 16px repeat-y,
+                  radial-gradient(circle at 100% 50%, transparent 4px, #FFFFFF 4.5px) 100% 0 / 100% 16px repeat-y;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sealRed selection:text-white">
+
+  <!-- 상단 공지 배너 -->
+  <div class="bg-forestDark text-cream text-xs sm:text-sm py-2.5 px-4 text-center font-medium">
+    <span class="inline-block bg-sealRed text-white text-[11px] font-bold px-2 py-0.5 rounded-full mr-1.5 align-middle">교내 캠페인 안내</span>
+    <span>2026년 12월 10일 (목) 점심 시간 · <strong>메이커실</strong> (결핵 바로 알기 부스 &amp; 크리스마스 씰 모금 부스 운영)</span>
+  </div>
+
+  <!-- 내비게이션 바 -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <!-- 로고 아이콘 (연대 리본 & 십자) -->
+        <span class="w-9 h-9 rounded-xl bg-sealRed text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <span class="block text-xs text-sealRed font-bold">우리 학교 세계시민 캠페인</span>
+          <span class="block text-sm sm:text-base font-extrabold text-forestDark tracking-tight">차가운 겨울 따뜻한 마음을 잇다</span>
+        </div>
+      </a>
+
+      <!-- 데스크톱 메뉴 -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-stone-700">
+        <a href="#about" class="hover:text-sealRed transition-colors">캠페인 소개</a>
+        <a href="#isolation" class="hover:text-sealRed transition-colors">사회적 고립과 결핵</a>
+        <a href="#prevention" class="hover:text-sealRed transition-colors">결핵 바로 알기·예방법</a>
+        <a href="#seal" class="hover:text-sealRed transition-colors">크리스마스 씰 기부</a>
+        <a href="#booth" class="hover:text-sealRed transition-colors">공유 이벤트·부스</a>
+        <a href="#references" class="hover:text-sealRed transition-colors">출처</a>
+      </nav>
+
+      <!-- 모바일 메뉴 버튼 -->
+      <button id="mobileMenuBtn" type="button" class="md:hidden p-2 rounded-lg text-stone-700 hover:bg-warmSand focus:outline-none" aria-label="메뉴 열기">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- 모바일 드롭다운 메뉴 -->
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-b border-stone-200 px-4 pt-2 pb-4 space-y-2 text-sm font-semibold text-stone-700">
+      <a href="#about" class="block py-2 px-3 rounded-lg hover:bg-warmSand">캠페인 소개</a>
+      <a href="#isolation" class="block py-2 px-3 rounded-lg hover:bg-warmSand">사회적 고립과 결핵</a>
+      <a href="#prevention" class="block py-2 px-3 rounded-lg hover:bg-warmSand">결핵 바로 알기·예방법</a>
+      <a href="#seal" class="block py-2 px-3 rounded-lg hover:bg-warmSand">크리스마스 씰 기부</a>
+      <a href="#booth" class="block py-2 px-3 rounded-lg hover:bg-warmSand">공유 이벤트·부스 안내</a>
+      <a href="#references" class="block py-2 px-3 rounded-lg hover:bg-warmSand">출처 및 참고 문헌</a>
+    </div>
+  </header>
+
+  <!-- 1. 히어로 섹션 -->
+  <section id="top" class="relative overflow-hidden bg-gradient-to-b from-warmSand/80 to-cream pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <!-- 좌측 텍스트 -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white border border-stone-200 rounded-full px-3.5 py-1.5 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-sealRed animate-pulse"></span>
+          <span class="text-xs sm:text-sm font-bold text-forest">사회적 고립 계층 결핵 퇴치 운동</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-forestDark leading-tight tracking-tight">
+          “결핵, 사라진 질병이 아니라<br class="hidden sm:inline" />
+          <span class="text-sealRed underline decoration-sealRed/30 decoration-4 underline-offset-8">잊혀진 질병</span>입니다”
+        </h1>
+
+        <p class="text-base sm:text-lg text-stone-700 leading-relaxed max-w-2xl">
+          결핵은 꾸준한 약물 치료로 완치될 수 있는 질병입니다. 하지만 1인 가구·독거노인·노숙인 등
+          <strong>사회적으로 고립되어 의료 접근성이 낮은 이웃</strong>에게는 여전히 생명을 위협하는 심각한 문제입니다.
+          우리 학교 공동체가 먼저 올바르게 알고, 따뜻한 관심과 연대로 변화를 시작합니다.
+        </p>
+
+        <!-- 핵심 행동 버튼 -->
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <a href="#booth" class="inline-flex items-center justify-center gap-2 bg-sealRed hover:bg-sealRedDark text-white font-bold px-6 py-3.5 rounded-xl shadow-md hover:shadow-lg transition-all text-sm sm:text-base">
+            <span>부스 &amp; 공유 이벤트 참여하기</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+          <a href="#prevention" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-stone-50 text-forestDark border border-stone-300 font-bold px-6 py-3.5 rounded-xl shadow-sm transition-all text-sm sm:text-base">
+            <span>일상 속 결핵 예방법 확인</span>
+          </a>
+        </div>
+
+        <!-- 참여 우선순위 요약 -->
+        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-stone-200/80 text-center sm:text-left">
+          <div class="bg-white/80 rounded-xl p-3 border border-stone-200/60">
+            <span class="text-xs font-bold text-sealRed block">STEP 01</span>
+            <span class="text-xs sm:text-sm font-bold text-stone-800">결핵 바로 알기</span>
+          </div>
+          <div class="bg-white/80 rounded-xl p-3 border border-stone-200/60">
+            <span class="text-xs font-bold text-forest block">STEP 02</span>
+            <span class="text-xs sm:text-sm font-bold text-stone-800">주변 지인께 공유</span>
+          </div>
+          <div class="bg-white/80 rounded-xl p-3 border border-stone-200/60">
+            <span class="text-xs font-bold text-amber-700 block">STEP 03</span>
+            <span class="text-xs sm:text-sm font-bold text-stone-800">크리스마스 씰 기부</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 우측 비주얼 카드 (캠페인 카드 요약) -->
+      <div class="lg:col-span-5">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-200/80 relative">
+          <div class="flex items-center justify-between pb-4 mb-5 border-b border-stone-100">
+            <span class="text-xs font-extrabold tracking-wider uppercase text-forest bg-emerald-50 px-3 py-1 rounded-full">CAMPAIGN BRIEF</span>
+            <span class="text-xs font-semibold text-stone-500">대한결핵협회 자료 참조</span>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-red-50 text-sealRed flex items-center justify-center shrink-0 font-extrabold text-sm">01</div>
+              <div>
+                <h2 class="font-bold text-stone-900 text-sm sm:text-base">사회적 고립 계층의 결핵 위험성</h2>
+                <p class="text-xs sm:text-sm text-stone-600 mt-0.5">국내 결핵 환자의 약 60%가 65세 이상 고령층이며, 주거·복약 관리 여건에 따라 치료 성과가 크게 달라집니다.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-forest flex items-center justify-center shrink-0 font-extrabold text-sm">02</div>
+              <div>
+                <h2 class="font-bold text-stone-900 text-sm sm:text-base">일상 속 결핵 예방 6대 수칙</h2>
+                <p class="text-xs sm:text-sm text-stone-600 mt-0.5">옷소매 기침 예절, 마스크 착용, 균형 잡힌 영양·운동, 주기적 환기 및 2주 이상 기침 시 공식 검진 안내 확인.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+          <div class="mt-6 pt-5 border-t border-stone-100 bg-warmSand/60 rounded-2xl p-4 space-y-3">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <p class="text-xs font-bold text-forestDark">교내 부스 운영 일시·장소</p>
+                <p class="text-sm font-extrabold text-sealRed mt-0.5">12/10 (목) 점심시간 · 메이커실</p>
+              </div>
+              <a href="#booth" class="shrink-0 bg-forest hover:bg-forestDark text-white text-xs font-bold px-3.5 py-2.5 rounded-xl transition-colors">
+                참여 안내
+              </a>
+            </div>
+            <div class="flex items-center justify-between gap-2 bg-white px-3 py-2 rounded-xl border border-stone-200/80">
+              <span class="text-xs font-mono font-bold text-forestDark truncate">https://icode-gachang.github.io/TB</span>
+              <button type="button" data-copy-url="https://icode-gachang.github.io/TB" class="copy-url-only shrink-0 text-[11px] font-bold bg-stone-100 hover:bg-stone-200 text-stone-800 px-2.5 py-1 rounded-lg transition-colors">
+                링크 복사
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 캠페인 소개 (왜 우리 학교 공동체인가?) -->
+  <section id="about" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+      <span class="text-xs font-extrabold tracking-widest uppercase text-sealRed">WHY THIS CAMPAIGN</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-forestDark">왜 우리 학교 공동체가 함께해야 할까요?</h2>
+      <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+        학교는 미래 시민들이 공동체 의식과 세계시민 정신을 배우고, 타인의 어려움에 공감하는 도덕적 민감성을 기르는 공간입니다.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-forest flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg text-stone-900 mb-2">감기와 구별해 바로 알기</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">
+          결핵은 초기 증상이 감기와 비슷해 놓치기 쉽습니다. 학생과 교직원이 결핵의 특징과 예방법을 정확히 익혀 가족과 지인에게까지 올바른 정보를 전합니다.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-red-50 text-sealRed flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg text-stone-900 mb-2">의료 불평등에 대한 공감</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">
+          우리가 당장 고위험군이 아닐지라도, 경제적·신체적 제약으로 검진과 꾸준한 복약 관리에서 소외된 사회적 고립 계층의 어려움을 이해하고 연대합니다.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg text-stone-900 mb-2">일상 속 지속 가능한 실천</h3>
+        <p class="text-sm text-stone-600 leading-relaxed">
+          일회성 관심에 그치지 않고, 홈페이지 공유를 통한 인식 확산과 대한결핵협회 크리스마스 씰 기부를 통해 실질적인 결핵 퇴치 사업에 힘을 보탭니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 핵심 내용 1: 사회적 고립 계층의 결핵 감염 위험성 (확인된 사실 vs 해석 구분) -->
+  <section id="isolation" class="py-16 sm:py-20 bg-warmSand/70 border-y border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-extrabold tracking-widest uppercase text-sealRed">CORE TOPIC 01 · DATA &amp; FACTS</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-forestDark mt-1">사회적 고립 계층의 결핵 위험성</h2>
+        <p class="text-sm sm:text-base text-stone-700 mt-2 leading-relaxed">
+          우리나라 결핵 현황과 취약계층 관리 사례를 <strong>확인된 통계·사례(사실)</strong>와 <strong>우리가 주목해야 할 의미(해석)</strong>로 나누어 살펴봅니다.
+        </p>
+      </div>
+
+      <!-- 통계 카드 3종 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
+          <span class="inline-block text-xs font-bold bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md mb-3">확인된 사실 ① · 국내 발생 현황</span>
+          <div class="text-3xl sm:text-4xl font-extrabold text-sealRed mb-1">OECD 2위</div>
+          <p class="text-sm font-bold text-stone-900 mb-2">국내 결핵 환자 중 약 60%가 65세 이상</p>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            한국은 여전히 OECD 국가 중 결핵 발생률 2위 수준이며, 국내 결핵 환자의 약 60%가 65세 이상 고령층에 집중되어 있습니다. <span class="text-stone-400">(서울경제, 2026)</span>
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
+          <span class="inline-block text-xs font-bold bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md mb-3">확인된 사실 ② · 사망원인통계</span>
+          <div class="text-3xl sm:text-4xl font-extrabold text-forestDark mb-1">1,160명</div>
+          <p class="text-sm font-bold text-stone-900 mb-2">2023년 결핵 사망자 중 65세 이상 고령층</p>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            통계청 사망원인통계(2023년) 기준 결핵은 사망률 순위 15위이며, 전체 결핵 사망자 중 65세 이상 고령층이 1,160명으로 대다수를 차지합니다. <span class="text-stone-400">(PHWR, 2024)</span>
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
+          <span class="inline-block text-xs font-bold bg-stone-100 text-stone-700 px-2.5 py-1 rounded-md mb-3">확인된 사실 ③ · 취약계층 여건</span>
+          <div class="text-3xl sm:text-4xl font-extrabold text-amber-700 mb-1">치료 중단 위험</div>
+          <p class="text-sm font-bold text-stone-900 mb-2">영양·주거·의료 접근성의 격차</p>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            독거노인, 노숙인, 외국인 노동자 등은 영양 상태나 주거 환경이 열악하고 의료 접근성이 낮아 발병 위험이 높고 꾸준한 복약 관리가 어렵습니다. <span class="text-stone-400">(연합뉴스, 2022 / 서울경제, 2026)</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- 치료 성공률 비교 시각화 + 캠페인 해석 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- 좌측: 치료 성공률 비교 그래프 -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-7 border border-stone-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold text-forest bg-emerald-50 px-2.5 py-1 rounded-md">서울서북병원 노숙인 결핵 환자 분석 사례</span>
+              <span class="text-xs text-stone-400">출처: 서울경제 (2026.03.12)</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-stone-900">퇴원 후 주거·복약 관리 연계 여부에 따른 치료 성공률</h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-1">
+              약물 치료 자체만큼이나 퇴원 이후의 주거 안정과 지속적인 복약 관리가 완치에 큰 영향을 미칩니다.
+            </p>
+          </div>
+
+          <div class="space-y-5 my-6">
+            <div>
+              <div class="flex justify-between text-sm font-bold mb-1.5">
+                <span class="text-forestDark">퇴원 후 복약 관리 · 주거 지원 시설 연계</span>
+                <span class="text-forest font-extrabold">약 95%</span>
+              </div>
+              <div class="w-full bg-stone-100 rounded-full h-5 overflow-hidden p-0.5">
+                <div class="bg-forest h-full rounded-full transition-all duration-700" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-bold mb-1.5">
+                <span class="text-stone-700">별도 지원 없이 지역사회 복귀</span>
+                <span class="text-sealRed font-extrabold">약 70%</span>
+              </div>
+              <div class="w-full bg-stone-100 rounded-full h-5 overflow-hidden p-0.5">
+                <div class="bg-sealRed/85 h-full rounded-full transition-all duration-700" style="width: 70%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-xs text-stone-500 bg-stone-50 p-3 rounded-xl border border-stone-100">
+            ※ 위 수치는 서울서북병원에서 치료받은 노숙인 결핵 환자 분석 보도 사례이며, 지자체에서도 취약계층을 위해 ‘찾아가는 결핵 검진’ 등을 운영하고 있습니다.
+          </p>
+        </div>
+
+        <!-- 우측: 우리의 해석 및 문제의식 -->
+        <div class="lg:col-span-6 bg-forestDark text-cream rounded-2xl p-6 sm:p-7 shadow-sm flex flex-col justify-between">
+          <div class="space-y-4">
+            <span class="inline-block text-xs font-extrabold tracking-wider uppercase bg-sealRed text-white px-3 py-1 rounded-full">우리 모둠의 해석과 문제의식</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold leading-snug">
+              결핵은 개인의 부주의만이 아니라<br />
+              ‘돌봄과 의료 접근성’의 사회 문제입니다
+            </h3>
+            <ul class="space-y-3 text-sm text-stone-200 leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-sealRed font-bold mt-0.5">●</span>
+                <span>환자 통계와 사망 통계는 서로 다른 지표이지만, 두 통계 모두에서 <strong>65세 이상 고령층의 비중이 매우 높다</strong>는 점은 고령층과 사회적 고립 계층이 조기 검진과 지속 치료에서 어려움을 겪을 수 있음을 보여줍니다.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sealRed font-bold mt-0.5">●</span>
+                <span>1인 가구와 독거노인이 늘어나는 사회에서 의료 접근성이 떨어지면 6개월 이상 꾸준히 약을 복용해야 하는 결핵 치료가 중단되기 쉽습니다.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-sealRed font-bold mt-0.5">●</span>
+                <span>따라서 결핵 퇴치를 위해서는 정확한 의학 정보 홍보와 더불어 <strong>취약계층의 검진·치료·복약 관리를 돕는 사회적 연대</strong>가 꼭 필요합니다.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-stone-300">
+            <span>대한결핵협회 공식 포털에서 더 많은 정보 확인</span>
+            <a href="https://knta.or.kr/" target="_blank" rel="noopener noreferrer" class="underline font-bold text-white hover:text-amber-300">
+              knta.or.kr 바로가기 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 핵심 내용 2: 결핵 바로 알기 & 일상 속 결핵 예방법 (대한결핵협회 기준) -->
+  <section id="prevention" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-3xl mb-10">
+      <span class="text-xs font-extrabold tracking-widest uppercase text-forest">CORE TOPIC 02 · KNTA HEALTH GUIDE</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-forestDark mt-1">결핵 바로 알기 &amp; 일상 속 결핵 예방법</h2>
+      <p class="text-sm sm:text-base text-stone-600 mt-2 leading-relaxed">
+        질병관리청 공익광고 및 대한결핵협회(<strong>knta.or.kr &gt; 결핵바로알기 &gt; 결핵이란</strong>) 안내를 바탕으로 정리했습니다.
+      </p>
+    </div>
+
+    <!-- 감기 vs 결핵 의심 신호 비교 타임라인 -->
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-stone-200 shadow-sm mb-10">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+        <div>
+          <span class="text-xs font-bold text-sealRed bg-red-50 px-2.5 py-1 rounded-md">질병관리청 결핵예방 공익광고 참조</span>
+          <h3 class="text-lg sm:text-xl font-extrabold text-stone-900 mt-2">감기와 헷갈리기 쉬운 결핵 의심 신호, 어떻게 다를까요?</h3>
+        </div>
+        <div class="inline-flex rounded-xl bg-stone-100 p-1 self-start">
+          <button type="button" data-tab="all" class="symptom-tab px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white text-forestDark shadow-sm">함께 비교</button>
+          <button type="button" data-tab="cold" class="symptom-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-stone-600">일반 감기</button>
+          <button type="button" data-tab="tb" class="symptom-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-stone-600">결핵 의심 시</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- 일반 감기 카드 -->
+        <div id="cardCold" class="rounded-2xl p-5 bg-stone-50 border border-stone-200">
+          <div class="flex items-center justify-between mb-3">
+            <span class="font-extrabold text-stone-800 text-base">일반적인 감기 경과</span>
+            <span class="text-xs font-bold bg-stone-200 text-stone-700 px-2.5 py-0.5 rounded-full">보통 1~2주 이내 호전</span>
+          </div>
+          <div class="space-y-2.5 text-sm text-stone-600">
+            <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-stone-100">
+              <span class="font-extrabold text-stone-500 text-xs w-14 shrink-0">1~7일</span>
+              <span>콧물, 인후통, 기침, 미열 등 호흡기 증상이 나타남</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-stone-100">
+              <span class="font-extrabold text-emerald-700 text-xs w-14 shrink-0">14일 전</span>
+              <span>충분한 휴식과 관리로 대개 2주가 되기 전 기침 증상이 멎음</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 결핵 의심 신호 카드 -->
+        <div id="cardTb" class="rounded-2xl p-5 bg-red-50/60 border border-sealRed/30">
+          <div class="flex items-center justify-between mb-3">
+            <span class="font-extrabold text-sealRedDark text-base">결핵 의심 신호 주의</span>
+            <span class="text-xs font-bold bg-sealRed text-white px-2.5 py-0.5 rounded-full">2주 이상 기침 지속 시 주의</span>
+          </div>
+          <div class="space-y-2.5 text-sm text-stone-700">
+            <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-red-100">
+              <span class="font-extrabold text-stone-500 text-xs w-14 shrink-0">초기</span>
+              <span>초기에는 감기와 비슷해 단순 감기로 여기고 지나치기 쉬움</span>
+            </div>
+            <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-red-100">
+              <span class="font-extrabold text-sealRed text-xs w-14 shrink-0">2주 이상</span>
+              <span><strong>2주 이상 기침이 계속</strong>되거나 가래·미열·체중 감소 등이 동반될 수 있음</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 의학적 안전 안내 문구 (선생님 피드백 반영) -->
+      <div class="mt-5 p-4 rounded-2xl bg-amber-50 border border-amber-200 flex items-start gap-3">
+        <svg class="w-5 h-5 text-amber-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z" />
+        </svg>
+        <p class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+          <strong>꼭 확인하세요:</strong> 기침 기간 등 증상만으로 스스로 결핵 여부를 단정할 수는 없습니다. 의심 증상이 있거나 정확한 검진·상담 기준이 필요한 경우에는
+          <a href="https://knta.or.kr/tb_info/whatIs_tb" target="_blank" rel="noopener noreferrer" class="underline font-bold text-forestDark hover:text-sealRed">대한결핵협회 공식 안내</a>,
+          질병관리청 콜센터(<strong>1339</strong>) 또는 가까운 <strong>보건소</strong>의 공식 안내를 확인해 주세요.
+        </p>
+      </div>
+    </div>
+
+    <!-- 일상 속 결핵 예방법 6가지 (대한결핵협회 기준) -->
+    <div>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-forestDark">일상 속 결핵 예방 6대 수칙</h3>
+          <p class="text-xs sm:text-sm text-stone-600 mt-1">카드를 눌러 내가 실천 중인 수칙을 체크해 보세요. (출처: 대한결핵협회 결핵바로알기)</p>
+        </div>
+        <span id="checkCounter" class="text-xs sm:text-sm font-bold text-forest bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-full self-start">
+          실천 체크: 0 / 6 완료
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="preventionGrid">
+        <!-- 수칙 1 -->
+        <button type="button" class="prev-card text-left bg-white hover:bg-stone-50 rounded-2xl p-5 border-2 border-stone-200 transition-all shadow-sm flex items-start gap-4" data-checked="false">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-forest flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+            </svg>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-forest">수칙 01</span>
+              <span class="check-badge text-xs font-bold text-stone-400">체크하기</span>
+            </div>
+            <h4 class="font-bold text-stone-900 text-base mt-1">기침할 때는 손 대신 팔꿈치 안쪽 옷소매로 코와 입을 가리기</h4>
+            <p class="text-xs text-stone-500 mt-1.5">올바른 기침 예절은 호흡기 감염병 전파를 막는 첫걸음입니다.</p>
+          </div>
+        </button>
+
+        <!-- 수칙 2 -->
+        <button type="button" class="prev-card text-left bg-white hover:bg-stone-50 rounded-2xl p-5 border-2 border-stone-200 transition-all shadow-sm flex items-start gap-4" data-checked="false">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-forest flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" />
+            </svg>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-forest">수칙 02</span>
+              <span class="check-badge text-xs font-bold text-stone-400">체크하기</span>
+            </div>
+            <h4 class="font-bold text-stone-900 text-base mt-1">기침이 계속되면 마스크 착용하기</h4>
+            <p class="text-xs text-stone-500 mt-1.5">기침 증상이 있을 때 마스크를 착용해 주변 사람들을 보호합니다.</p>
+          </div>
+        </button>
+
+        <!-- 수칙 3 -->
+        <button type="button" class="prev-card text-left bg-white hover:bg-stone-50 rounded-2xl p-5 border-2 border-stone-200 transition-all shadow-sm flex items-start gap-4" data-checked="false">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-forest flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+            </svg>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-forest">수칙 03</span>
+              <span class="check-badge text-xs font-bold text-stone-400">체크하기</span>
+            </div>
+            <h4 class="font-bold text-stone-900 text-base mt-1">균형 있는 영양식 섭취하기</h4>
+            <p class="text-xs text-stone-500 mt-1.5">고른 영양 섭취는 면역력을 유지하고 결핵균에 맞서는 기본 힘입니다.</p>
+          </div>
+        </button>
+
+        <!-- 수칙 4 -->
+        <button type="button" class="prev-card text-left bg-white hover:bg-stone-50 rounded-2xl p-5 border-2 border-stone-200 transition-all shadow-sm flex items-start gap-4" data-checked="false">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-forest flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+            </svg>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-forest">수칙 04</span>
+              <span class="check-badge text-xs font-bold text-stone-400">체크하기</span>
+            </div>
+            <h4 class="font-bold text-stone-900 text-base mt-1">규칙적인 운동하기</h4>
+            <p class="text-xs text-stone-500 mt-1.5">꾸준한 신체 활동과 충분한 휴식으로 건강한 체력을 기릅니다.</p>
+          </div>
+        </button>
+
+        <!-- 수칙 5 -->
+        <button type="button" class="prev-card text-left bg-white hover:bg-stone-50 rounded-2xl p-5 border-2 border-stone-200 transition-all shadow-sm flex items-start gap-4" data-checked="false">
+          <div class="w-12 h-12 rounded-2xl bg-red-50 text-sealRed flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+            </svg>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-sealRed">수칙 05</span>
+              <span class="check-badge text-xs font-bold text-stone-400">체크하기</span>
+            </div>
+            <h4 class="font-bold text-stone-900 text-base mt-1">2주 이상 기침이 지속되면 결핵검진 안내 확인</h4>
+            <p class="text-xs text-stone-500 mt-1.5">기침이 2주 이상 이어진다면 방치하지 말고 보건소·의료기관의 공식 검진 안내를 확인합니다.</p>
+          </div>
+        </button>
+
+        <!-- 수칙 6 -->
+        <button type="button" class="prev-card text-left bg-white hover:bg-stone-50 rounded-2xl p-5 border-2 border-stone-200 transition-all shadow-sm flex items-start gap-4" data-checked="false">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-forest flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+            </svg>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-forest">수칙 06</span>
+              <span class="check-badge text-xs font-bold text-stone-400">체크하기</span>
+            </div>
+            <h4 class="font-bold text-stone-900 text-base mt-1">주기적으로 환기시키기</h4>
+            <p class="text-xs text-stone-500 mt-1.5">교실과 실내 공간을 자주 환기해 쾌적한 공기 환경을 유지합니다.</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 핵심 내용 3: 대한결핵협회 크리스마스 씰 모금 사업 소개 -->
+  <section id="seal" class="py-16 sm:py-20 bg-gradient-to-br from-sealRed to-sealRedDark text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="inline-block text-xs font-extrabold tracking-widest uppercase bg-white/15 px-3.5 py-1 rounded-full">
+            CORE TOPIC 03 · CHRISTMAS SEAL CAMPAIGN
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+            “크리스마스 씰은<br />
+            구입이 아닌 기부입니다”
+          </h2>
+          <p class="text-sm sm:text-base text-red-50 leading-relaxed">
+            지난 60여 년 동안 우리나라 결핵퇴치 사업의 원동력이 되어온 <strong>대한결핵협회 크리스마스 씰 모금운동</strong>은
+            우리 주변의 결핵 환자를 돕고 결핵퇴치 사업을 지원하는 공식 기부금 모금 운동입니다.
+            오늘날에는 전통 씰뿐 아니라 그린씰(전자파차단 스티커), 엽서, 모바일 이모티콘 등 다양한 형태로 발행되고 있습니다.
+          </p>
+
+          <!-- 기금 사용처 6가지 -->
+          <div class="bg-white/10 backdrop-blur rounded-2xl p-5 border border-white/20">
+            <h3 class="text-sm font-extrabold text-amber-200 mb-3">조성된 결핵퇴치 기금은 어디에 사용되나요?</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm font-medium">
+              <div class="flex items-center gap-2 bg-black/15 px-3 py-2 rounded-xl">
+                <span class="text-amber-300 font-bold">✓</span>
+                <span>취약계층 결핵환자 발견 사업</span>
+              </div>
+              <div class="flex items-center gap-2 bg-black/15 px-3 py-2 rounded-xl">
+                <span class="text-amber-300 font-bold">✓</span>
+                <span>결핵 환자 수용시설 지원</span>
+              </div>
+              <div class="flex items-center gap-2 bg-black/15 px-3 py-2 rounded-xl">
+                <span class="text-amber-300 font-bold">✓</span>
+                <span>학생 결핵환자 치료·학업 지원</span>
+              </div>
+              <div class="flex items-center gap-2 bg-black/15 px-3 py-2 rounded-xl">
+                <span class="text-amber-300 font-bold">✓</span>
+                <span>대국민 결핵 예방·인식 홍보</span>
+              </div>
+              <div class="flex items-center gap-2 bg-black/15 px-3 py-2 rounded-xl">
+                <span class="text-amber-300 font-bold">✓</span>
+                <span>결핵균 검사와 치료 연구</span>
+              </div>
+              <div class="flex items-center gap-2 bg-black/15 px-3 py-2 rounded-xl">
+                <span class="text-amber-300 font-bold">✓</span>
+                <span>저개발국 결핵퇴치 사업 지원</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 공식 기부 스토어 바로가기 -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="https://loveseal.knta.or.kr/christmas/business_introduce.html" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-white text-sealRedDark hover:bg-cream font-extrabold px-6 py-3.5 rounded-xl shadow-md transition-all text-sm sm:text-base">
+              <span>대한결핵협회 크리스마스 씰 기부 스토어</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+            <a href="https://knta.or.kr/" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-transparent hover:bg-white/10 text-white border border-white/40 font-bold px-5 py-3.5 rounded-xl transition-all text-sm">
+              <span>대한결핵협회 공식 홈페이지 (knta.or.kr)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 우측: 크리스마스 씰 스탬프 카드 -->
+        <div class="lg:col-span-5">
+          <div class="seal-stamp text-slateInk rounded-2xl p-6 sm:p-8 shadow-2xl border-4 border-amber-200/80">
+            <div class="border-2 border-dashed border-sealRed/40 rounded-xl p-5 text-center space-y-4">
+              <div class="inline-flex items-center gap-1.5 text-xs font-extrabold text-sealRed bg-red-50 px-3 py-1 rounded-full">
+                <span>KOREAN NATIONAL TUBERCULOSIS ASSOCIATION</span>
+              </div>
+              <!-- 복십자 상징 SVG -->
+              <div class="w-20 h-20 mx-auto rounded-full bg-red-50 flex items-center justify-center border-2 border-sealRed/20">
+                <svg class="w-11 h-11 text-sealRed" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+                  <rect x="28" y="8" width="8" height="48" rx="2" />
+                  <rect x="16" y="18" width="32" height="7" rx="2" />
+                  <rect x="12" y="33" width="40" height="7" rx="2" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-extrabold text-forestDark">작은 씰 한 장이 잇는 희망</h3>
+                <p class="text-xs sm:text-sm text-stone-600 mt-1.5 leading-relaxed">
+                  교내 메이커실 부스에서도 노트북을 통해 대한결핵협회 공식 크리스마스 씰 기부 경로를 직접 확인하고 모금에 동참할 수 있습니다.
+                </p>
+              </div>
+              <div class="bg-cream rounded-xl p-3.5 text-left text-xs text-stone-700 space-y-1 border border-stone-200">
+                <p class="font-bold text-forestDark">🔒 투명한 모금 및 개인정보 보호 원칙</p>
+                <p>• 모금 참여 시 <strong>개인정보 수집·이용 동의서</strong>를 통해 목적·보유기간·거부 권리를 명확히 안내합니다.</p>
+                <p>• 원하지 않을 경우 인적 사항을 남기지 않는 <strong>익명 참여</strong>도 자유롭게 가능합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 캠페인 홍보 홈페이지 공유 이벤트 & 부스 운영 안내 -->
+  <section id="booth" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+      <span class="text-xs font-extrabold tracking-widest uppercase text-sealRed">PARTICIPATE &amp; SHARE</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-forestDark">부스 운영 및 홈페이지 공유 이벤트 안내</h2>
+      <p class="text-sm sm:text-base text-stone-600">
+        금전 모금이 부담스러워도 괜찮습니다! 부스 설명을 듣거나 캠페인 웹페이지를 주변에 공유하는 것만으로도 소중한 참여가 됩니다.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+      <!-- 부스 1: 결핵 바로 알기 부스 -->
+      <div class="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200 shadow-sm">
+        <div class="flex items-center justify-between mb-4">
+          <span class="bg-emerald-50 text-forest text-xs font-extrabold px-3 py-1 rounded-full">BOOTH 01</span>
+          <span class="text-xs font-bold text-stone-500">12/10 (목) 점심시간 · 메이커실</span>
+        </div>
+        <h3 class="text-xl font-extrabold text-forestDark mb-2">결핵 바로 알기 &amp; 공유 이벤트 부스</h3>
+        <p class="text-sm text-stone-600 leading-relaxed mb-4">
+          질병관리청 결핵 예방 공익광고 영상과 캠페인 홍보 홈페이지를 함께 살펴보며 결핵의 증상과 예방법을 쉽고 정확하게 안내합니다.
+        </p>
+        <ul class="space-y-2 text-xs sm:text-sm text-stone-700 bg-cream rounded-2xl p-4 border border-stone-200/70">
+          <li>• <strong>공익광고 &amp; 웹페이지 관람:</strong> 감기와 결핵의 차이점 및 6대 예방 수칙 안내</li>
+          <li>• <strong>공유 이벤트 참여:</strong> 아래 버튼 또는 QR코드로 웹페이지(<span class="font-mono text-xs text-forestDark">https://icode-gachang.github.io/TB</span>)를 친구·가족에게 공유하고 부스에서 인증하면 <strong>소정의 간식</strong>을 드립니다!</li>
+        </ul>
+      </div>
+
+      <!-- 부스 2: 크리스마스 씰 모금 부스 -->
+      <div class="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200 shadow-sm">
+        <div class="flex items-center justify-between mb-4">
+          <span class="bg-red-50 text-sealRed text-xs font-extrabold px-3 py-1 rounded-full">BOOTH 02</span>
+          <span class="text-xs font-bold text-stone-500">12/10 (목) 점심시간 · 메이커실</span>
+        </div>
+        <h3 class="text-xl font-extrabold text-forestDark mb-2">크리스마스 씰 모금 안내 부스</h3>
+        <p class="text-sm text-stone-600 leading-relaxed mb-4">
+          부스에 비치된 노트북을 통해 대한결핵협회 공식 크리스마스 씰 기부 스토어와 기금 사용처를 확인하고 자발적으로 기부에 동참할 수 있습니다.
+        </p>
+        <ul class="space-y-2 text-xs sm:text-sm text-stone-700 bg-cream rounded-2xl p-4 border border-stone-200/70">
+          <li>• <strong>공식 기부 경로 안내:</strong> 대한결핵협회 크리스마스 씰 기부 사업 소개</li>
+          <li>• <strong>개인정보 보호 준수:</strong> 개인정보 수집·이용 동의서를 비치하며, 동의하지 않더라도 익명으로 자유롭게 참여할 수 있습니다.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 공유 이벤트 액션 박스 + QR 코드 위젯 + 개인정보 동의서 안내 토글 -->
+    <div class="bg-warmSand rounded-3xl p-6 sm:p-8 border border-stone-300/70 space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- 좌측: 공식 주소 및 공유 버튼 -->
+        <div class="lg:col-span-8 text-center lg:text-left space-y-4">
+          <span class="inline-block bg-sealRed text-white text-xs font-bold px-3 py-1 rounded-full">캠페인 홍보 홈페이지 공유 이벤트</span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-forestDark">이 페이지를 공유해 ‘잊혀진 질병’ 결핵을 함께 알려주세요!</h3>
+          <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">
+            공식 캠페인 웹페이지 주소를 복사하거나 오른쪽 QR코드를 스캔해 친구·가족에게 공유한 뒤,
+            <strong>12월 10일(목) 점심시간 메이커실 부스</strong>에서 공유 화면을 보여주시면 소정의 간식을 드립니다.
+          </p>
+
+          <!-- 공식 URL 카드 -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 bg-white p-2.5 rounded-2xl border border-stone-200 shadow-sm max-w-xl mx-auto lg:mx-0">
+            <div class="flex items-center gap-2 px-3 py-1.5 flex-1 min-w-0">
+              <span class="text-xs font-extrabold text-forest shrink-0">공식 주소</span>
+              <a href="https://icode-gachang.github.io/TB" target="_blank" rel="noopener noreferrer" class="font-mono text-xs sm:text-sm font-bold text-stone-800 hover:text-sealRed truncate">
+                https://icode-gachang.github.io/TB
+              </a>
+            </div>
+            <button type="button" data-copy-url="https://icode-gachang.github.io/TB"
+                    class="copy-url-only shrink-0 bg-stone-100 hover:bg-stone-200 text-stone-900 font-bold text-xs px-4 py-2.5 rounded-xl transition-colors">
+              URL만 복사
+            </button>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1">
+            <button id="copyShareBtn" type="button"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-forest hover:bg-forestDark text-white font-extrabold px-6 py-3.5 rounded-2xl shadow-md hover:shadow-lg transition-all text-sm">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 1 0 0 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186 9.566-5.314m-9.566 7.5 9.566 5.314m0 0a2.25 2.25 0 1 0 3.935 2.186 2.25 2.25 0 0 0-3.935-2.186Zm0-12.814a2.25 2.25 0 1 0 3.933-2.185 2.25 2.25 0 0 0-3.933 2.185Z" />
+              </svg>
+              <span>초대 문구 + 링크 함께 복사하기</span>
+            </button>
+
+            <button id="togglePrivacyBtn" type="button"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-stone-50 text-stone-800 border border-stone-300 font-bold px-5 py-3.5 rounded-2xl transition-all text-xs sm:text-sm">
+              <span>개인정보 수집·이용 동의서 미리보기</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 우측: QR 코드 카드 (포스터·부스 게시용 QR) -->
+        <div class="lg:col-span-4 flex justify-center">
+          <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm text-center w-full max-w-[240px]">
+            <span class="block text-[11px] font-extrabold text-sealRed tracking-wider uppercase mb-2">SCAN TO VISIT &amp; SHARE</span>
+            <div class="bg-cream p-3 rounded-xl border border-stone-200/80 flex items-center justify-center">
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=122E22&bgcolor=FAF7F2&data=https%3A%2F%2Ficode-gachang.github.io%2FTB"
+                   alt="캠페인 홈페이지 QR 코드 (https://icode-gachang.github.io/TB)"
+                   class="w-36 h-36 rounded-lg"
+                   onerror="this.style.display='none'; document.getElementById('qrFallback').classList.remove('hidden');" />
+              <div id="qrFallback" class="hidden w-36 h-36 flex flex-col items-center justify-center text-center p-2 bg-white rounded-lg border border-dashed border-stone-300">
+                <span class="text-xs font-extrabold text-forestDark">캠페인 공식 웹페이지</span>
+                <span class="text-[11px] font-mono text-sealRed break-all mt-1">icode-gachang.github.io/TB</span>
+              </div>
+            </div>
+            <p class="text-xs font-bold text-stone-800 mt-2.5">휴대폰 카메라로 스캔해 접속</p>
+            <p class="text-[11px] font-mono text-stone-500 mt-0.5 break-all">icode-gachang.github.io/TB</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 복사 결과 알림 메시지 박스 (alert 대신 사용) -->
+      <div id="copyFeedback" class="hidden max-w-2xl mx-auto bg-emerald-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow text-center">
+        복사되었습니다! 메신저에 붙여넣어 친구·가족에게 공유하고, 12/10(목) 점심시간 메이커실 부스에서 간식을 받아가세요!
+      </div>
+
+      <!-- 개인정보 수집·이용 동의서 상세 안내 (접이식) -->
+      <div id="privacyBox" class="hidden max-w-2xl mx-auto text-left bg-white rounded-2xl p-5 sm:p-6 border border-stone-200 shadow-sm space-y-2.5 text-xs sm:text-sm text-stone-700">
+        <h4 class="font-extrabold text-forestDark text-base">[부스 운영 시 개인정보 수집·이용 동의서 안내]</h4>
+        <p>본 캠페인은 「개인정보 보호법」 제15조에 따라 아래 내용을 안내하고 동의를 받은 경우에만 최소한의 정보를 수집합니다.</p>
+        <ul class="space-y-1.5 bg-stone-50 p-4 rounded-xl border border-stone-100">
+          <li><strong>1. 수집·이용 목적:</strong> 캠페인 기부 참여 확인 및 안내</li>
+          <li><strong>2. 수집 항목:</strong> 성명, 학년·반·번호(또는 학번) <span class="text-stone-500">(교직원·학부모의 경우 소속 구분)</span></li>
+          <li><strong>3. 보유 및 이용 기간:</strong> 캠페인 종료 및 기부 집계 완료 후 <strong>즉시 파기</strong></li>
+          <li><strong>4. 동의 거부 권리 및 불이익:</strong> 동의를 거부할 권리가 있으며, 거부 시에도 인적 사항을 남기지 않는 <strong>익명 모금 및 부스 참여에는 아무런 제한이 없습니다.</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. 출처 및 참고 문헌 -->
+  <footer id="references" class="bg-stone-900 text-stone-300 py-14 border-t border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+      <div>
+        <span class="text-xs font-extrabold tracking-widest uppercase text-amber-400">REFERENCES &amp; SOURCES</span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-1">출처 및 참고 문헌</h2>
+        <p class="text-xs sm:text-sm text-stone-400 mt-1">본 캠페인 웹페이지의 통계, 의학 예방법 및 모금 사업 안내는 아래 공식 자료와 언론 보도를 바탕으로 작성되었습니다.</p>
+      </div>
+
+      <ol class="space-y-3 text-xs sm:text-sm text-stone-300 list-decimal list-inside leading-relaxed bg-stone-800/60 p-5 sm:p-6 rounded-2xl border border-stone-700/80">
+        <li>
+          박지수. ““결핵은 사회문제”… 1인가구·취약계층 관리가 관건”. <span class="text-stone-400">서울경제, 2026년 3월 12일. (2026년 11월 28일 접속).</span>
+          <a href="https://www.sedaily.com/article/20018411" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://www.sedaily.com/article/20018411</a>
+        </li>
+        <li>
+          이혜원, 김진선, 김지은, 박영준. “통계청 사망원인통계 기준 2023년 우리나라 결핵 사망 현황”. <span class="text-stone-400">주간 건강과 질병(PHWR), 2024년 12월 12일. (2026년 11월 28일 접속).</span>
+          <a href="https://www.phwr.org/journal/view.html?uid=831&vmd=Full#n" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://www.phwr.org/journal/view.html?uid=831&amp;vmd=Full#n</a>
+        </li>
+        <li>
+          이재현. “원주시, 노숙인 '찾아가는 결핵 검진' 연 2회 실시”. <span class="text-stone-400">연합뉴스, 2022년 10월 17일. (2026년 11월 30일 접속).</span>
+          <a href="https://www.yna.co.kr/view/AKR20221017022600062" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://www.yna.co.kr/view/AKR20221017022600062</a>
+        </li>
+        <li>
+          대한결핵협회. “크리스마스씰 모금사업”. <span class="text-stone-400">크리스마스 씰 기부 스토어, 작성 연도 미상. (2026년 11월 28일 접속).</span>
+          <a href="https://loveseal.knta.or.kr/christmas/business_introduce.html" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://loveseal.knta.or.kr/christmas/business_introduce.html</a>
+        </li>
+        <li>
+          질병관리청 아프지마TV. “결핵공익광고(동영상)”. <span class="text-stone-400">유튜브, 2018년 9월 30일. (2026년 11월 28일 접속).</span>
+          <a href="https://www.youtube.com/watch?v=n0xuLIrJ2f4" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://www.youtube.com/watch?v=n0xuLIrJ2f4</a>
+        </li>
+        <li>
+          결핵ZERO 유튜브 질병관리청. “2015년 결핵예방 TV 공익광고(40초/자막)”. <span class="text-stone-400">유튜브, 2015년 10월 5일. (2026년 11월 28일 접속).</span>
+          <a href="https://www.youtube.com/watch?v=Hy6G8_EzSTU" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://www.youtube.com/watch?v=Hy6G8_EzSTU</a>
+        </li>
+        <li>
+          대한결핵협회. “결핵바로알기 &gt; 결핵이란 (일상 속 결핵 예방법)”. <span class="text-stone-400">대한결핵협회 공식 홈페이지.</span>
+          <a href="https://knta.or.kr/tb_info/whatIs_tb" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline break-all">https://knta.or.kr/tb_info/whatIs_tb</a>
+        </li>
+      </ol>
+
+      <div class="pt-6 border-t border-stone-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-stone-400">
+        <p><strong class="text-stone-200">차가운 겨울 따뜻한 마음을 잇다 : 사회적 고립 계층 결핵 퇴치 운동</strong> · 기획·운영: 권리호, 김정한, 이지후, 허준수</p>
+        <p>도덕2 · 세계시민으로서 지속 가능한 캠페인 기획하기</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 인터랙션 스크립트 -->
+  <script>
+    // 1. 모바일 메뉴 토글
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    // 2. 감기 vs 결핵 의심 신호 비교 탭 전환
+    const symptomTabs = document.querySelectorAll('.symptom-tab');
+    const cardCold = document.getElementById('cardCold');
+    const cardTb = document.getElementById('cardTb');
+
+    symptomTabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        symptomTabs.forEach(b => {
+          b.classList.remove('bg-white', 'text-forestDark', 'shadow-sm');
+          b.classList.add('text-stone-600');
+        });
+        btn.classList.add('bg-white', 'text-forestDark', 'shadow-sm');
+        btn.classList.remove('text-stone-600');
+
+        const tab = btn.getAttribute('data-tab');
+        if (tab === 'all') {
+          cardCold.classList.remove('hidden');
+          cardTb.classList.remove('hidden');
+        } else if (tab === 'cold') {
+          cardCold.classList.remove('hidden');
+          cardTb.classList.add('hidden');
+        } else if (tab === 'tb') {
+          cardCold.classList.add('hidden');
+          cardTb.classList.remove('hidden');
+        }
+      });
+    });
+
+    // 3. 결핵 예방 6대 수칙 인터랙티브 체크리스트
+    const prevCards = document.querySelectorAll('.prev-card');
+    const checkCounter = document.getElementById('checkCounter');
+
+    prevCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const isChecked = card.getAttribute('data-checked') === 'true';
+        const badge = card.querySelector('.check-badge');
+        if (!isChecked) {
+          card.setAttribute('data-checked', 'true');
+          card.classList.remove('border-stone-200', 'bg-white');
+          card.classList.add('border-forest', 'bg-emerald-50/40');
+          badge.textContent = '실천 완료 ✓';
+          badge.classList.remove('text-stone-400');
+          badge.classList.add('text-forest');
+        } else {
+          card.setAttribute('data-checked', 'false');
+          card.classList.add('border-stone-200', 'bg-white');
+          card.classList.remove('border-forest', 'bg-emerald-50/40');
+          badge.textContent = '체크하기';
+          badge.classList.add('text-stone-400');
+          badge.classList.remove('text-forest');
+        }
+        const checkedCount = document.querySelectorAll('.prev-card[data-checked="true"]').length;
+        checkCounter.textContent = `실천 체크: ${checkedCount} / ${prevCards.length} 완료`;
+      });
+    });
+
+    // 4. 공유 이벤트 문구 & 링크 복사 (iframe 환경 호환 execCommand 사용)
+    const OFFICIAL_URL = 'https://icode-gachang.github.io/TB';
+    const copyShareBtn = document.getElementById('copyShareBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    const urlOnlyButtons = document.querySelectorAll('.copy-url-only');
+
+    function copyTextToClipboard(text, message) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        if (copyFeedback) {
+          copyFeedback.textContent = message;
+          copyFeedback.classList.remove('hidden');
+          setTimeout(() => {
+            copyFeedback.classList.add('hidden');
+          }, 5000);
+        }
+      } catch (err) {
+        if (copyFeedback) {
+          copyFeedback.textContent = `링크를 직접 복사해 주세요: ${OFFICIAL_URL}`;
+          copyFeedback.classList.remove('hidden');
+        }
+      }
+      document.body.removeChild(textarea);
+    }
+
+    urlOnlyButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        copyTextToClipboard(
+          OFFICIAL_URL,
+          `공식 주소(${OFFICIAL_URL})가 복사되었습니다! 친구·가족에게 공유하고 12/10(목) 점심시간 메이커실 부스를 방문해 주세요.`
+        );
+      });
+    });
+
+    if (copyShareBtn) {
+      copyShareBtn.addEventListener('click', () => {
+        const shareText = `[차가운 겨울 따뜻한 마음을 잇다 : 사회적 고립 계층 결핵 퇴치 운동]\n"결핵, 사라진 질병이 아니라 잊혀진 질병입니다."\n2026년 12월 10일(목) 점심시간 메이커실 부스에서 결핵 예방법과 대한결핵협회 크리스마스 씰 기부에 함께해 주세요!\n캠페인 공식 홈페이지: ${OFFICIAL_URL}`;
+        copyTextToClipboard(
+          shareText,
+          '초대 문구와 공식 링크(https://icode-gachang.github.io/TB)가 복사되었습니다! 메신저에 붙여넣어 공유해 주세요.'
+        );
+      });
+    }
+
+    // 5. 개인정보 수집·이용 동의서 안내 토글
+    const togglePrivacyBtn = document.getElementById('togglePrivacyBtn');
+    const privacyBox = document.getElementById('privacyBox');
+    if (togglePrivacyBtn && privacyBox) {
+      togglePrivacyBtn.addEventListener('click', () => {
+        privacyBox.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
